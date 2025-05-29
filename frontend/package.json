@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "watch": "nodemon --watch src --ext js,mjs,cjs,ts,tsx,jsx --exec 'npm run build'",
     "preview": "vite preview",
     "lint": "eslint .",
